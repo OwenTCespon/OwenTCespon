@@ -6,7 +6,7 @@
   -  [Event Organiser](https://github.com/OwenTCespon/Event-Organiser)
 
 - <b> Graphics (C++, OpenGL, GLFW, GLM, Assimp, and SOIL2) </b>
-  - [Solar System Exploration Game](https://github.com/OwenTCespon/ArduinoSwampCoolerProject)
+  - [Solar System Exploration Game](https://github.com/OwenTCespon/Solar-Exploration-Game)
 
 - <b> Arduino </b>
   - [Arduino Swamp Cooler](https://github.com/OwenTCespon/ArduinoSwampCoolerProject)
