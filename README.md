@@ -2,11 +2,15 @@
   
 <h2>👨‍💻 Software Development Projects:</h2>
 
-- <b>Arduino</b>
+- <b> Full Stack Web App (Laravel) </b>
+  -  [Event Organiser](https://github.com/OwenTCespon/Event-Organiser)
+
+- <b> Graphics (C++, OpenGL, GLFW, GLM, Assimp, and SOIL2) </b>
+  - [Solar System Exploration Game](https://github.com/OwenTCespon/ArduinoSwampCoolerProject)
+
+- <b> Arduino </b>
   - [Arduino Swamp Cooler](https://github.com/OwenTCespon/ArduinoSwampCoolerProject)
     
-- <b>Graphics (Open GL)</b>
-  - [Solar System Exploration Game](https://github.com/OwenTCespon/ArduinoSwampCoolerProject)
 
 
 <h2> 🤳 Connect with me:</h2>
